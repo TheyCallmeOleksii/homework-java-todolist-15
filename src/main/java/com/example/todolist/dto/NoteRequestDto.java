@@ -5,7 +5,7 @@ import jakarta.validation.constraints.Size;
 import lombok.Data;
 
 @Data
-public class NoteRequest {
+public class NoteRequestDto {
 
     @NotBlank(message = "Title cannot be empty")
     @Size(max = 250, message = "Title must not exceed 250 characters")
